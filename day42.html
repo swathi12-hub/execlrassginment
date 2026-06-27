@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Website</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#4CAF50;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .container{
+            width:90%;
+            max-width:900px;
+            margin:auto;
+            padding:20px;
+        }
+
+        section{
+            background:white;
+            margin:20px 0;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            color:#4CAF50;
+            margin-bottom:15px;
+        }
+
+        .profile{
+            text-align:center;
+        }
+
+        .profile img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            border:4px solid #4CAF50;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        table,th,td{
+            border:1px solid #555;
+        }
+
+        th{
+            background:#4CAF50;
+            color:white;
+        }
+
+        th,td{
+            padding:10px;
+            text-align:center;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+        }
+
+        input,textarea{
+            padding:10px;
+            margin:10px 0;
+            border:1px solid gray;
+            border-radius:5px;
+        }
+
+        button{
+            background:#4CAF50;
+            color:white;
+            border:none;
+            padding:12px;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#2e8b57;
+        }
+
+        audio,video{
+            width:100%;
+            margin-top:10px;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nakka Swathi</h1>
+    <p>Student Profile Website</p>
+</header>
+
+<div class="container">
+
+    <!-- Profile Image -->
+
+    <section class="profile">
+        <h2>Profile</h2>
+
+        <img src="PASSPHOTO.jpg" alt="Profile Image">
+
+    </section>
+
+    <!-- About Me -->
+
+    <section>
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is <strong>Nakka Swathi</strong>. I am complete my master in yogi vemana university.
+            I am passionate about Web Development, Python Programming,
+            Machine Learning, and continuously improving my technical skills.
+        </p>
+
+    </section>
+
+    <!-- Audio -->
+
+    <section>
+
+        <h2>My Favorite Song</h2>
+
+        <audio controls>
+            <source src="swathi.mpeg" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+    </section>
+
+    <!-- Video -->
+
+    <section>
+
+        <h2>Sample Video</h2>
+
+        <video controls>
+            <source src="swathi.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+    </section>
+
+    <!-- Education Table -->
+
+    <section>
+
+        <h2>Educational Qualifications</h2>
+
+        <table>
+
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Board/University</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>msc(computer)</td>
+                <td>yogi vemana university </td>
+                <td>yogi vemana university</td>
+                <td>2024-2026</td>
+            </tr>
+
+            <tr>
+                <td>Intermediate (MPC)</td>
+                <td>Junior College</td>
+                <td>Board of Intermediate</td>
+                <td>2023</td>
+            </tr>
+
+            <tr>
+                <td>SSC</td>
+                <td>Z.P. High School</td>
+                <td>State Board</td>
+                <td>2021</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- Contact Form -->
+
+    <section>
+
+        <h2>Registration / Contact Form</h2>
+
+        <form>
+
+            <input type="text" placeholder="Enter Your Name" required>
+
+            <input type="email" placeholder="Enter Your Email" required>
+
+            <input type="tel" placeholder="Enter Mobile Number">
+
+            <textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </section>
+
+</div>
+
+<footer>
+
+    <p>© 2026 Nakka Swathi | Student Profile Website</p>
+
+</footer>
+
+</body>
+</html>
